@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reserve Table - Thar Treats</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo">
+        <img src="img/logo_imge.png">
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+    </nav>
+</header>
+
+<section class="gallery-section">
+    <h2>Choose Your Royal Table</h2>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="https://images.pexels.com/photos/6267/menu-restaurant-vintage-table.jpg">
+            <button onclick="reserveTable('Table 1')">Reserve</button>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.pexels.com/photos/67468/pexels-photo-67468.jpeg">
+            <button onclick="reserveTable('Table 2')">Reserve</button>
+        </div>
+
+    </div>
+</section>
+
+<script>
+function reserveTable(table){
+    alert(table + " Reserved Successfully!");
+}
+</script>
+
+</body>
+</html>
